@@ -1,0 +1,8 @@
+opencv-python
+matplotlib
+torch
+torchvision
+open3d
+gTTS
+Pillow
+numpy
